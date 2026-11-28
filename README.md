@@ -3,7 +3,7 @@
 > A curated list of awesome packages, articles, and other cool resources from the Wagtail community.
 > [Wagtail](https://wagtail.org/) is a Python CMS powered by Django, focusing on flexibility and user experience.
 
-*You might also like [Awesome Django](https://github.com/wsvincent/awesome-django) ⭐ 11,312 | 🐛 7 | 🌐 Python | 📅 2026-10-26 and [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 337,462 | 🐛 27 | 🌐 Python | 📅 2026-11-17. :snake:*
+*You might also like [Awesome Django](https://github.com/wsvincent/awesome-django) ⭐ 11,313 | 🐛 7 | 🌐 Python | 📅 2026-10-26 and [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 337,652 | 🐛 17 | 🌐 Python | 📅 2026-11-28. :snake:*
 
 ## Contents
 
@@ -42,8 +42,8 @@
 
 ## General resources
 
-* [Code repository](https://github.com/wagtail/wagtail) ⭐ 20,810 | 🐛 1,016 | 🌐 Python | 📅 2026-11-27
-* [Official demo](https://github.com/wagtail/bakerydemo) ⭐ 1,089 | 🐛 63 | 🌐 Python | 📅 2026-11-27
+* [Code repository](https://github.com/wagtail/wagtail) ⭐ 20,676 | 🐛 1,018 | 🌐 Python | 📅 2026-11-27
+* [Official demo](https://github.com/wagtail/bakerydemo) ⭐ 1,089 | 🐛 63 | 🌐 Python | 📅 2026-11-28
 * [Official site](https://wagtail.org/)
 * [User guide](https://guide.wagtail.org/)
 * [Developer docs](https://docs.wagtail.org/)
@@ -159,8 +159,8 @@
 ### Templates & Starter Kits
 
 * [Pipit](https://github.com/Frojd/Wagtail-Pipit) ⭐ 258 | 🐛 49 | 🌐 Python | 📅 2026-11-12 – Pipit is a Wagtail CMS boilerplate which aims to provide an easy and modern developer workflow with a React-rendered frontend.
-* [Sites Conformes](https://github.com/numerique-gouv/sites-conformes) ⭐ 70 | 🐛 59 | 🌐 Python | 📅 2026-11-27 - Gestionnaire de contenu permettant de créer et gérer un site internet basé sur le Système de design de l'État, accessible et sécurisé. Basé sur Wagtail CMS.
-* [cookiecutter-wagtail-vix](https://github.com/engineervix/cookiecutter-wagtail-vix) ⭐ 40 | 🐛 14 | 🌐 Python | 📅 2026-11-23 - a minimal, batteries-included, reusable project skeleton to serve as a starting point for a Wagtail project.
+* [Sites Conformes](https://github.com/numerique-gouv/sites-conformes) ⭐ 70 | 🐛 61 | 🌐 Python | 📅 2026-11-27 - Gestionnaire de contenu permettant de créer et gérer un site internet basé sur le Système de design de l'État, accessible et sécurisé. Basé sur Wagtail CMS.
+* [cookiecutter-wagtail-vix](https://github.com/engineervix/cookiecutter-wagtail-vix) ⭐ 40 | 🐛 15 | 🌐 Python | 📅 2026-11-28 - a minimal, batteries-included, reusable project skeleton to serve as a starting point for a Wagtail project.
 * [cookiecutter-wagtail-package](https://github.com/wagtail/cookiecutter-wagtail-package) ⭐ 24 | 🐛 5 | 🌐 Python | 📅 2026-11-25 - A cookiecutter template for building Wagtail add-on packages.
 * [Wagtail for Platform.sh](https://github.com/platformsh-templates/wagtail) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-12-08 - Wagtail template for Platform.sh.
 
@@ -311,7 +311,7 @@
 * [consumerfinance.gov](https://github.com/cfpb/consumerfinance.gov) ⭐ 331 | 🐛 38 | 🌐 Python | 📅 2026-11-24 - Django project protecting American consumers.
 * [Outreachy website](https://github.com/outreachy/website) ⭐ 311 | 🐛 216 | 🌐 HTML | 📅 2026-11-27 - Code for the Outreachy website, based on Python, Django, and Bootstrap.
 * [Federal Election Commission](https://github.com/fecgov/fec-cms) ⭐ 106 | 🐛 495 | 🌐 Python | 📅 2026-11-24 – The content management system (CMS) for the new Federal Election Commission website.
-* [Western Friend website](https://github.com/WesternFriend/westernfriend.org) ⭐ 65 | 🐛 75 | 🌐 Python | 📅 2026-11-22 - A website for Western Friend (westernfriend.org), a Quaker publication that provides resources and support for Quaker communities and individuals seeking to live out their faith in the world. Western Friend is part of the Religious Society of Friends.
+* [Western Friend website](https://github.com/WesternFriend/westernfriend.org) ⭐ 65 | 🐛 75 | 🌐 Python | 📅 2026-11-28 - A website for Western Friend (westernfriend.org), a Quaker publication that provides resources and support for Quaker communities and individuals seeking to live out their faith in the world. Western Friend is part of the Religious Society of Friends.
 * [SecureDrop](https://github.com/freedomofpress/securedrop.org) ⭐ 45 | 🐛 81 | 🌐 Python | 📅 2026-11-25 - Code for the SecureDrop project website.
 * [Wagtail user guide](https://github.com/wagtail/guide) ⭐ 36 | 🐛 81 | 🌐 Python | 📅 2026-11-27 - A website to teach Wagtail CMS to content editors, moderators and administrators.
 * [Bow Valley SPCA Website](https://github.com/nfletton/bvspca) ⭐ 10 | 🐛 9 | 🌐 Python | 📅 2025-05-27 - Wagtail/Django based website of the Bow Valley SPCA.
@@ -328,4 +328,4 @@ This work by [Springload](https://www.springload.co.nz/) and other contributors 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
