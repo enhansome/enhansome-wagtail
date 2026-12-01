@@ -3,7 +3,7 @@
 > A curated list of awesome packages, articles, and other cool resources from the Wagtail community.
 > [Wagtail](https://wagtail.org/) is a Python CMS powered by Django, focusing on flexibility and user experience.
 
-*You might also like [Awesome Django](https://github.com/wsvincent/awesome-django) ⭐ 11,313 | 🐛 7 | 🌐 Python | 📅 2026-10-26 and [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 338,115 | 🐛 19 | 🌐 Python | 📅 2026-11-28. :snake:*
+*You might also like [Awesome Django](https://github.com/wsvincent/awesome-django) ⭐ 11,315 | 🐛 7 | 🌐 Python | 📅 2026-10-26 and [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 338,409 | 🐛 22 | 🌐 Python | 📅 2026-11-28. :snake:*
 
 ## Contents
 
@@ -42,8 +42,8 @@
 
 ## General resources
 
-* [Code repository](https://github.com/wagtail/wagtail) ⭐ 20,714 | 🐛 1,018 | 🌐 Python | 📅 2026-11-27
-* [Official demo](https://github.com/wagtail/bakerydemo) ⭐ 1,091 | 🐛 63 | 🌐 Python | 📅 2026-11-30
+* [Code repository](https://github.com/wagtail/wagtail) ⭐ 20,744 | 🐛 1,018 | 🌐 Python | 📅 2026-11-27
+* [Official demo](https://github.com/wagtail/bakerydemo) ⭐ 1,091 | 🐛 63 | 🌐 Python | 📅 2026-12-01
 * [Official site](https://wagtail.org/)
 * [User guide](https://guide.wagtail.org/)
 * [Developer docs](https://docs.wagtail.org/)
@@ -64,8 +64,8 @@
 
 ### Widgets
 
-* [wagtail-markdown](https://github.com/torchbox/wagtail-markdown) ⭐ 220 | 🐛 11 | 🌐 Python | 📅 2026-10-05 - Markdown support for Wagtail.
-* [Wagtail-Geo-Widget](https://github.com/Frojd/wagtail-geo-widget) ⭐ 152 | 🐛 13 | 🌐 Python | 📅 2026-11-26 - Wagtail-Geo-Widget is the complete map solution for your Wagtail site.
+* [wagtail-markdown](https://github.com/torchbox/wagtail-markdown) ⭐ 221 | 🐛 11 | 🌐 Python | 📅 2026-10-05 - Markdown support for Wagtail.
+* [Wagtail-Geo-Widget](https://github.com/Frojd/wagtail-geo-widget) ⭐ 152 | 🐛 9 | 🌐 Python | 📅 2026-12-01 - Wagtail-Geo-Widget is the complete map solution for your Wagtail site.
 * [wagtail-autocomplete](https://github.com/wagtail/wagtail-autocomplete) ⭐ 131 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - An Autocomplete edit handler for selecting Pages, Snippets, and more.
 * [wagtail-generic-chooser](https://github.com/wagtail/wagtail-generic-chooser) ⭐ 115 | 🐛 15 | 🌐 Python | 📅 2026-08-26 - A toolkit for custom chooser popups in Wagtail.
 * [wagtailgmaps](https://github.com/springload/wagtailgmaps) ⭐ 83 | 🐛 11 | 🌐 Python | 📅 2025-06-17 - Simple Google Maps address formatter for Wagtail fields.
@@ -98,7 +98,7 @@
 
 ### Customer experience
 
-* [Wagtail Personalisation](https://github.com/wagtail-nest/wagtail-personalisation) ⭐ 129 | 🐛 43 | 🌐 Python | 📅 2026-08-13 - Rule-based personalisation for Wagtail CMS.
+* [Wagtail Personalisation](https://github.com/wagtail-nest/wagtail-personalisation) ⭐ 130 | 🐛 43 | 🌐 Python | 📅 2026-08-13 - Rule-based personalisation for Wagtail CMS.
 * [Wagtail Experiments](https://github.com/torchbox/wagtail-experiments) ⭐ 108 | 🐛 9 | 🌐 Python | 📅 2025-12-16 - A/B testing for Wagtail.
 
 ### Security
@@ -107,13 +107,13 @@
 
 ### Media
 
-* [wagtailmedia](https://github.com/torchbox/wagtailmedia) ⭐ 252 | 🐛 27 | 🌐 Python | 📅 2026-10-05 - A Wagtail module for managing video and audio files within the admin.
+* [wagtailmedia](https://github.com/torchbox/wagtailmedia) ⭐ 253 | 🐛 27 | 🌐 Python | 📅 2026-10-05 - A Wagtail module for managing video and audio files within the admin.
 * [Wagtail Transcription](https://github.com/j-bodek/wagtail-transcription) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-12-31 - Provides a field to automatically create transcriptions from YouTube videos.
 
 ### Translations
 
-* [Wagtail Localize](https://github.com/wagtail/wagtail-localize) ⭐ 260 | 🐛 184 | 🌐 Python | 📅 2026-11-23 - Translation plugin for Wagtail CMS.
-* [Wagtail Modeltranslation](https://github.com/infoportugal/wagtail-modeltranslation) ⭐ 151 | 🐛 13 | 🌐 Python | 📅 2026-10-19 - Simple app to patch modeltranslation (<https://github.com/deschler/django-modeltranslation> ⭐ 1,483 | 🐛 128 | 🌐 Python | 📅 2026-11-20) into Wagtail CMS.
+* [Wagtail Localize](https://github.com/wagtail/wagtail-localize) ⭐ 261 | 🐛 184 | 🌐 Python | 📅 2026-11-23 - Translation plugin for Wagtail CMS.
+* [Wagtail Modeltranslation](https://github.com/infoportugal/wagtail-modeltranslation) ⭐ 151 | 🐛 13 | 🌐 Python | 📅 2026-10-19 - Simple app to patch modeltranslation (<https://github.com/deschler/django-modeltranslation> ⭐ 1,484 | 🐛 128 | 🌐 Python | 📅 2026-11-20) into Wagtail CMS.
 
 ### Forms
 
@@ -159,9 +159,9 @@
 ### Templates & Starter Kits
 
 * [Pipit](https://github.com/Frojd/Wagtail-Pipit) ⭐ 258 | 🐛 49 | 🌐 Python | 📅 2026-11-12 – Pipit is a Wagtail CMS boilerplate which aims to provide an easy and modern developer workflow with a React-rendered frontend.
-* [Sites Conformes](https://github.com/numerique-gouv/sites-conformes) ⭐ 70 | 🐛 61 | 🌐 Python | 📅 2026-11-27 - Gestionnaire de contenu permettant de créer et gérer un site internet basé sur le Système de design de l'État, accessible et sécurisé. Basé sur Wagtail CMS.
+* [Sites Conformes](https://github.com/numerique-gouv/sites-conformes) ⭐ 70 | 🐛 56 | 🌐 Python | 📅 2026-12-01 - Gestionnaire de contenu permettant de créer et gérer un site internet basé sur le Système de design de l'État, accessible et sécurisé. Basé sur Wagtail CMS.
 * [cookiecutter-wagtail-vix](https://github.com/engineervix/cookiecutter-wagtail-vix) ⭐ 40 | 🐛 14 | 🌐 Python | 📅 2026-11-29 - a minimal, batteries-included, reusable project skeleton to serve as a starting point for a Wagtail project.
-* [cookiecutter-wagtail-package](https://github.com/wagtail/cookiecutter-wagtail-package) ⭐ 24 | 🐛 5 | 🌐 Python | 📅 2026-11-25 - A cookiecutter template for building Wagtail add-on packages.
+* [cookiecutter-wagtail-package](https://github.com/wagtail/cookiecutter-wagtail-package) ⭐ 24 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - A cookiecutter template for building Wagtail add-on packages.
 * [Wagtail for Platform.sh](https://github.com/platformsh-templates/wagtail) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-12-08 - Wagtail template for Platform.sh.
 
 ### Templates (start command)
@@ -310,12 +310,12 @@
 
 * [consumerfinance.gov](https://github.com/cfpb/consumerfinance.gov) ⭐ 331 | 🐛 38 | 🌐 Python | 📅 2026-11-24 - Django project protecting American consumers.
 * [Outreachy website](https://github.com/outreachy/website) ⭐ 313 | 🐛 216 | 🌐 HTML | 📅 2026-11-27 - Code for the Outreachy website, based on Python, Django, and Bootstrap.
-* [Federal Election Commission](https://github.com/fecgov/fec-cms) ⭐ 106 | 🐛 495 | 🌐 Python | 📅 2026-11-30 – The content management system (CMS) for the new Federal Election Commission website.
+* [Federal Election Commission](https://github.com/fecgov/fec-cms) ⭐ 106 | 🐛 495 | 🌐 Python | 📅 2026-12-01 – The content management system (CMS) for the new Federal Election Commission website.
 * [Western Friend website](https://github.com/WesternFriend/westernfriend.org) ⭐ 65 | 🐛 75 | 🌐 Python | 📅 2026-11-28 - A website for Western Friend (westernfriend.org), a Quaker publication that provides resources and support for Quaker communities and individuals seeking to live out their faith in the world. Western Friend is part of the Religious Society of Friends.
-* [SecureDrop](https://github.com/freedomofpress/securedrop.org) ⭐ 45 | 🐛 81 | 🌐 Python | 📅 2026-11-25 - Code for the SecureDrop project website.
-* [Wagtail user guide](https://github.com/wagtail/guide) ⭐ 36 | 🐛 81 | 🌐 Python | 📅 2026-11-27 - A website to teach Wagtail CMS to content editors, moderators and administrators.
+* [SecureDrop](https://github.com/freedomofpress/securedrop.org) ⭐ 45 | 🐛 80 | 🌐 Python | 📅 2026-11-30 - Code for the SecureDrop project website.
+* [Wagtail user guide](https://github.com/wagtail/guide) ⭐ 36 | 🐛 82 | 🌐 Python | 📅 2026-12-01 - A website to teach Wagtail CMS to content editors, moderators and administrators.
 * [Bow Valley SPCA Website](https://github.com/nfletton/bvspca) ⭐ 10 | 🐛 9 | 🌐 Python | 📅 2025-05-27 - Wagtail/Django based website of the Bow Valley SPCA.
-* [Torchbox.com on Wagtail](https://github.com/torchbox/torchbox.com) ⭐ 9 | 🐛 13 | 🌐 Python | 📅 2026-11-30 – Torchbox digital agency website.
+* [Torchbox.com on Wagtail](https://github.com/torchbox/torchbox.com) ⭐ 9 | 🐛 12 | 🌐 Python | 📅 2026-12-01 – Torchbox digital agency website.
 * [Penticon Public Library](https://github.com/danlerche/public-library-wagtailCMS) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-15 - This is an example public library website using wagtail CMS.
 
 ## Contribute
@@ -328,4 +328,4 @@ This work by [Springload](https://www.springload.co.nz/) and other contributors 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
